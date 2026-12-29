@@ -2,7 +2,7 @@
 
 [![Join the chat at https://gitter.im/softwaremill/sttp](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/softwaremill/sttp)
 [![CI](https://github.com/softwaremill/sttp-shared/workflows/CI/badge.svg)](https://github.com/softwaremill/sttp-shared/actions?query=workflow%3A%22CI%22)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.softwaremill.sttp.shared/core_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.softwaremill.sttp.shared/core_2.12)
+[![Maven Central](https://maven-badges.sml.io/maven-central/com.softwaremill.sttp.shared/core_2.12/badge.svg)](https://maven-badges.sml.io/maven-central/com.softwaremill.sttp.shared/core_2.12)
 
 sttp is a family of Scala HTTP-related projects, and currently includes:
 
